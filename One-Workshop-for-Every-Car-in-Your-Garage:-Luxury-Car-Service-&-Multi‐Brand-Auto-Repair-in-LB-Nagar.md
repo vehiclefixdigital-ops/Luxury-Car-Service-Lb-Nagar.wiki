@@ -14,11 +14,11 @@ Complete Mechanical & Body Care: Periodic service, engine overhauls, DSG/automat
 
 Genuine Spare Parts & Transparent Starting Prices: Manufacturer-recommended oils, filters, brake systems, and suspension parts with upfront estimates before work begins.
 
-Free Doorstep Pickup & DroBook Your Service at VehicleFix LB Nagar:
+Free Doorstep Pickup & Drop, Book Your Service at VehicleFix LB Nagar:
 
  Address: H.No. 3-14-135/32, Sailajapuri Colony, Opp. KBR Convention, Mansoorabad, L.B. Nagar, Hyderabad – 500068
 
  Call / WhatsApp: +91 80192 24740
 
-  [Multi-Brand Car Service LB Nagar](https://www.vehiclefix.in/car-service-in-lb-nagar/) | [Luxury Car Service LB Nagar](https://www.vehiclefix.in/luxury-car-service-in-lb-nagar/)p: Convenient pickup and delivery across LB Nagar and neighboring East Hyderabad hubs (pickup & drop available for eligible locations).
+  [Multi-Brand Car Service LB Nagar](https://www.vehiclefix.in/car-service-in-lb-nagar/) | [Luxury Car Service LB Nagar](https://www.vehiclefix.in/luxury-car-service-in-lb-nagar/): Convenient pickup and delivery across LB Nagar and neighboring East Hyderabad hubs (pickup & drop available for eligible locations).
 
